@@ -1,0 +1,36 @@
+body{
+            background-color: rgb(235, 169, 184);
+           display: flex;
+           justify-content: center;
+           text-align: center; 
+        
+           
+        
+        }
+        #calculator{
+    
+            padding: 10px;
+            margin-bottom: 10px;
+            margin-top: 80px;
+            border:3px solid rgb(33, 11, 33);
+            box-shadow: 5px white;
+            border-radius: 5px;
+            width:200px 
+            
+            
+        }
+        #display{
+           margin: 10px;
+           width: 85%;
+           font-size: 25px ;
+        }
+        #button_container{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        button{
+             width: 45px;
+             height: 45px;
+             margin: 3px;
+        }
